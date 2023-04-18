@@ -10,3 +10,5 @@ TODO:
     * [ ] Using FLOWPanel as a lifting surface plate (VLM with chord-wise elements)
 * [ ] OpenVSP -> FLOWUnsteady coupling
 * [ ] Develop unstructured capabilities of FLOWPanel
+* [ ] Test non-linear cl capabilities of wing model using the lookup tables
+* [ ] Shed separated wake from lookup table
